@@ -1,0 +1,50 @@
+name: Brewfile UI evidence
+on:
+  push:
+    branches: [brewfile-ui-evidence-v1]
+permissions:
+  contents: read
+jobs:
+  file-menu:
+    runs-on: macos-26
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        version: [baseline, candidate]
+    env:
+      BREWUI_FILE_MENU_CANDIDATE: ${{ matrix.version == 'candidate' && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Restore base sources for the comparison
+        if: matrix.version == 'baseline'
+        run: git diff 424f66a632d3e420be448030113c951acaff260f 1c16e09eeb13a2ce7552ee10180823fb895ac9cc -- Homebrew Sources Tests | git apply --reverse
+      - name: Select expected menu for the test runner
+        run: |
+          if [ "$BREWUI_FILE_MENU_CANDIDATE" = 1 ]; then
+            sed -i '' 's/let candidate = ProcessInfo.*/let candidate = true/' BrewUITests/Tests/BrewfileEvidenceUITests.swift
+          else
+            sed -i '' 's/let candidate = ProcessInfo.*/let candidate = false/' BrewUITests/Tests/BrewfileEvidenceUITests.swift
+          fi
+      - name: Run File-menu check with fake Homebrew
+        run: |
+          set -o pipefail
+          scripts/test-ui -only-testing:BrewUITests/BrewfileEvidenceUITests | tee evidence.log
+      - name: Export screenshots
+        if: always()
+        run: |
+          if [ -d UITestResults.xcresult ]; then
+            xcrun xcresulttool export attachments --path UITestResults.xcresult --output-path evidence
+          fi
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: brewfile-${{ matrix.version }}-evidence
+          path: |
+            evidence
+            evidence.log
+          retention-days: 7
