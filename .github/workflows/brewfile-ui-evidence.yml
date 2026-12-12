@@ -25,10 +25,11 @@ jobs:
       - name: Select expected menu for the test runner
         run: |
           if [ "$BREWUI_FILE_MENU_CANDIDATE" = 1 ]; then
-            sed -i '' 's/let candidate = ProcessInfo.*/let candidate = true/' BrewUITests/Tests/BrewfileEvidenceUITests.swift
+            sed -i '' 's/let candidate = ProcessInfo.*/let candidate = Int("1") == 1/' BrewUITests/Tests/BrewfileEvidenceUITests.swift
           else
-            sed -i '' 's/let candidate = ProcessInfo.*/let candidate = false/' BrewUITests/Tests/BrewfileEvidenceUITests.swift
+            sed -i '' 's/let candidate = ProcessInfo.*/let candidate = Int("0") == 1/' BrewUITests/Tests/BrewfileEvidenceUITests.swift
           fi
+          sed -i '' 's/cancel.click()/app.typeKey(XCUIKeyboardKey.escape.rawValue, modifierFlags: [])/' BrewUITests/Tests/BrewfileEvidenceUITests.swift
       - name: Run File-menu check with fake Homebrew
         run: |
           set -o pipefail
