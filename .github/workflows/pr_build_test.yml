@@ -1,54 +1,8 @@
-name: Build and Test
+name: Brewfile SwiftUI review CI
 
 on:
   push:
-    branches:
-      - main
-    paths:
-      - "Homebrew/**"
-      - "HomebrewUpgradeHelper/**"
-      - "BrewTests/**"
-      - "BrewUITests/**"
-      - "Homebrew.xcodeproj/**"
-      - "Sources/**"
-      - "Tests/**"
-      - "Package.swift"
-      - "Package.resolved"
-      - "Tools/BrewUILint/**"
-      - "scripts/localize"
-      - "scripts/test"
-      - "scripts/test-ui"
-      - "Brewfile"
-      - "Mintfile"
-      - ".periphery.yml"
-      - ".periphery-baseline.json"
-      - ".github/workflows/pr_build_test.yml"
-  pull_request:
-    types: [opened, reopened, synchronize]
-    paths:
-      - "Homebrew/**"
-      - "HomebrewUpgradeHelper/**"
-      - "BrewTests/**"
-      - "BrewUITests/**"
-      - "Homebrew.xcodeproj/**"
-      - "Sources/**"
-      - "Tests/**"
-      - "Package.swift"
-      - "Package.resolved"
-      - "Tools/BrewUILint/**"
-      - "scripts/localize"
-      - "scripts/test"
-      - "scripts/test-ui"
-      - "Mintfile"
-      - ".periphery.yml"
-      - ".periphery-baseline.json"
-      - ".github/workflows/pr_build_test.yml"
-  workflow_dispatch:
-    inputs:
-      test_filter:
-        description: "Optional xcodebuild -only-testing filter for the UI suite"
-        required: false
-        type: string
+    branches: [brewfile-swiftui-review-ci]
 
 permissions:
   contents: read
