@@ -49,7 +49,30 @@ jobs:
       # Xcode emits the compiler's string data during the build above but only the IDE writes it
       # back into the catalogs, so do that here and fail if a catalog no longer matches the code.
       - name: Check string catalogs are in sync
+        id: string-catalog-check
         run: scripts/localize sync --check --skip-build --derived-data DerivedData
+
+      - name: Capture Xcode-generated catalog changes
+        id: capture-catalog-sync
+        if: ${{ failure() && steps.string-catalog-check.outcome == 'failure' }}
+        run: |
+          set -euo pipefail
+          scripts/localize sync --skip-build --derived-data DerivedData
+          scripts/localize sync --check --skip-build --derived-data DerivedData
+          mkdir -p "$RUNNER_TEMP/brewui-catalog-sync"
+          git diff --binary -- '*.xcstrings' > "$RUNNER_TEMP/brewui-catalog-sync/catalog.patch"
+          test -s "$RUNNER_TEMP/brewui-catalog-sync/catalog.patch"
+          cd "$RUNNER_TEMP/brewui-catalog-sync"
+          shasum -a 256 catalog.patch > catalog.patch.sha256
+
+      - name: Upload catalog sync patch
+        if: ${{ failure() && steps.capture-catalog-sync.outcome == 'success' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: brewfile-catalog-sync
+          path: ${{ runner.temp }}/brewui-catalog-sync/
+          if-no-files-found: error
+          retention-days: 7
 
       - name: Capture Swift toolchain fingerprint
         id: swift-toolchain
