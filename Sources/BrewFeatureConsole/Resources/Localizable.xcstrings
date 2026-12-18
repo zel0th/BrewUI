@@ -45,6 +45,12 @@
             "state": "translated",
             "value": "Очистити"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить"
+          }
         }
       }
     },
@@ -92,6 +98,12 @@
             "state": "translated",
             "value": "Очистити завершені завдання "
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить завершённые задачи из консоли"
+          }
         }
       }
     },
@@ -135,6 +147,12 @@
           }
         },
         "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очищено"
+          }
+        },
+        "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Очищено"
@@ -186,6 +204,12 @@
             "state": "translated",
             "value": "Скопійовано"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопировано"
+          }
         }
       }
     },
@@ -232,6 +256,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Копіювати"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопировать"
           }
         }
       }
@@ -280,6 +310,12 @@
             "state": "translated",
             "value": "Скопіювати вивід у буфер обміну"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопировать вывод в буфер обмена"
+          }
         }
       }
     },
@@ -326,6 +362,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Закрити"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрыть"
           }
         }
       }
@@ -374,6 +416,12 @@
             "state": "translated",
             "value": "Автоматично розгортати панель консолі"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открывать консоль автоматически"
+          }
         }
       }
     },
@@ -420,6 +468,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Сховати консоль"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скрыть консоль"
           }
         }
       }
@@ -468,6 +522,12 @@
             "state": "translated",
             "value": "Сховати консоль"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скрыть консоль"
+          }
         }
       }
     },
@@ -515,6 +575,12 @@
             "state": "translated",
             "value": "Немає активності"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет задач"
+          }
         }
       }
     },
@@ -558,6 +624,12 @@
           }
         },
         "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        },
+        "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Готово"
@@ -609,6 +681,12 @@
             "state": "translated",
             "value": "Запустіть команду brew, щоб побачити тут вивід."
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выполните команду brew, чтобы увидеть здесь её вывод."
+          }
         }
       }
     },
@@ -655,6 +733,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Зберегти "
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранить"
           }
         }
       }
@@ -703,6 +787,12 @@
             "state": "translated",
             "value": "Зберегти вивід у файл"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранить вывод в файл"
+          }
         }
       }
     },
@@ -749,6 +839,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Показати консоль"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать консоль"
           }
         }
       }
@@ -797,6 +893,12 @@
             "state": "translated",
             "value": "Показати консоль"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать консоль"
+          }
         }
       }
     },
@@ -843,6 +945,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "готово"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "завершено"
           }
         }
       }
@@ -891,6 +999,12 @@
             "state": "translated",
             "value": "помилка"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ошибка"
+          }
         }
       }
     },
@@ -925,6 +1039,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "оновлення"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "обновление списка пакетов"
           }
         }
       }
@@ -973,6 +1093,12 @@
             "state": "translated",
             "value": "виконується"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "выполняется"
+          }
         }
       }
     },
@@ -1016,6 +1142,12 @@
           }
         },
         "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "— %@"
+          }
+        },
+        "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "— %@"
@@ -1067,6 +1199,12 @@
             "state": "translated",
             "value": "- готово"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "— завершено"
+          }
         }
       }
     },
@@ -1113,6 +1251,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "- помилка · вихід %d"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "— ошибка · код завершения %d"
           }
         }
       }

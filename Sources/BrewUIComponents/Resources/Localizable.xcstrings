@@ -45,6 +45,12 @@
             "state" : "translated",
             "value" : "%1$@ %2$@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@"
+          }
         }
       }
     },
@@ -97,6 +103,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld 日前"
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld день назад"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дня назад"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дней назад"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дня назад"
+                }
+              }
+            }
           }
         }
       }
@@ -151,6 +187,36 @@
             "state" : "translated",
             "value" : "%lld 時間前"
           }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld час назад"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld часа назад"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld часов назад"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld часа назад"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -204,6 +270,36 @@
             "state" : "translated",
             "value" : "%lld 分前"
           }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld минуту назад"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld минуты назад"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld минут назад"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld минуты назад"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -244,6 +340,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "1 日前"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 день назад"
           }
         }
       }
@@ -286,6 +388,12 @@
             "state" : "translated",
             "value" : "1 時間前"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 час назад"
+          }
         }
       }
     },
@@ -326,6 +434,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "1 分前"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 минуту назад"
           }
         }
       }
@@ -368,6 +482,12 @@
             "state" : "translated",
             "value" : "コピーしました"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировано"
+          }
         }
       }
     },
@@ -408,6 +528,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "コピー"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать"
           }
         }
       }
@@ -450,6 +576,12 @@
             "state" : "translated",
             "value" : "すべてコピー"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать всё"
+          }
         }
       }
     },
@@ -490,6 +622,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrew が見つかりませんでした。インストールするか、brew がデフォルトの場所にあることを確認してください。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew не найден. Установите его или проверьте, что brew находится в стандартном каталоге."
           }
         }
       }
@@ -532,6 +670,12 @@
             "state" : "translated",
             "value" : "検索"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найти"
+          }
         }
       }
     },
@@ -573,6 +717,12 @@
             "state" : "translated",
             "value" : "Homebrew コマンドが失敗しました。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось выполнить команду Homebrew."
+          }
         }
       }
     },
@@ -607,6 +757,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrew の処理は終わりましたが、サービスが要求した状態になっていません。コンソールを確認して再読み込みしてください。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команда Homebrew завершилась, но служба не перешла в нужное состояние. Проверьте вывод в консоли и обновите список."
           }
         }
       }
@@ -649,6 +805,12 @@
             "state" : "translated",
             "value" : "Homebrew がアプリで読み取れない出力を返しました。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложению не удалось прочитать вывод Homebrew."
+          }
         }
       }
     },
@@ -689,6 +851,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再読み込み"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить данные"
           }
         }
       }
@@ -731,6 +899,12 @@
             "state" : "translated",
             "value" : "再試行"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить"
+          }
         }
       }
     },
@@ -771,6 +945,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ターミナルコマンド"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команда для Терминала"
           }
         }
       }
@@ -813,6 +993,12 @@
             "state" : "translated",
             "value" : "ターミナルコマンド"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команды для Терминала"
+          }
         }
       }
     },
@@ -847,6 +1033,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このサービスはここでは管理できません。状態を再読み込みするか、ターミナルを使用してください。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Здесь нельзя управлять этой службой. Обновите её состояние или воспользуйтесь Терминалом."
           }
         }
       }
@@ -888,6 +1080,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "たった今"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "только что"
           }
         }
       }

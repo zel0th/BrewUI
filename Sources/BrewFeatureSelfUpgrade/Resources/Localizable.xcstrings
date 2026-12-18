@@ -39,6 +39,12 @@
             "state" : "translated",
             "value" : "Homebrew アプリの新しいバージョンがあります"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступна новая версия приложения Homebrew"
+          }
         }
       }
     },
@@ -79,6 +85,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "後で"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Позже"
           }
         }
       }
@@ -121,6 +133,12 @@
             "state" : "translated",
             "value" : "Homebrew アプリは最新バージョンにアップデートされました。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложение Homebrew обновлено до последней версии."
+          }
         }
       }
     },
@@ -161,6 +179,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrew アプリは最新です"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установлена последняя версия Homebrew"
           }
         }
       }
@@ -203,6 +227,12 @@
             "state" : "translated",
             "value" : "Homebrew アプリはアップデートされませんでした"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось обновить приложение Homebrew"
+          }
         }
       }
     },
@@ -243,6 +273,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップデートが完了しなかったため、以前のバージョンのままです。パッケージ一覧の上のバナーから再試行できます。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновление не завершилось. Приложение осталось на прежней версии. Повторить попытку можно с панели над списком пакетов."
           }
         }
       }
@@ -285,6 +321,12 @@
             "state" : "translated",
             "value" : "Homebrew アプリをアップデート"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновление приложения Homebrew"
+          }
         }
       }
     },
@@ -325,6 +367,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップデートに失敗しました: %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось обновить: %@"
           }
         }
       }
@@ -367,6 +415,12 @@
             "state" : "translated",
             "value" : "Homebrew アプリをアップデート"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить приложение Homebrew"
+          }
         }
       }
     },
@@ -407,6 +461,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ にアップデート"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить до %@"
           }
         }
       }

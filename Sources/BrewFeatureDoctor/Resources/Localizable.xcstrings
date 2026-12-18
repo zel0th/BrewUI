@@ -39,6 +39,12 @@
             "state" : "translated",
             "value" : "%@、修正可能"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, доступно исправление"
+          }
         }
       }
     },
@@ -79,6 +85,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "brew doctor の出力をコピー"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать вывод brew doctor"
           }
         }
       }
@@ -121,6 +133,12 @@
             "state" : "translated",
             "value" : "出力をコピー"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать вывод"
+          }
         }
       }
     },
@@ -161,6 +179,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "危険"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Опасность"
           }
         }
       }
@@ -203,6 +227,12 @@
             "state" : "translated",
             "value" : "診断"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Диагностика"
+          }
         }
       }
     },
@@ -243,6 +273,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "診断で見つかった問題"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Список проблем диагностики"
           }
         }
       }
@@ -285,6 +321,12 @@
             "state" : "translated",
             "value" : "修正可能"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно исправление"
+          }
         }
       }
     },
@@ -325,6 +367,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最終確認"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Последняя проверка:"
           }
         }
       }
@@ -367,6 +415,12 @@
             "state" : "translated",
             "value" : "管理者権限が必要 · ターミナルで実行"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запускается в Терминале с правами администратора"
+          }
         }
       }
     },
@@ -407,6 +461,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "問題は見つかりませんでした"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проблем не найдено"
           }
         }
       }
@@ -449,6 +509,12 @@
             "state" : "translated",
             "value" : "選択されていません"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ничего не выбрано"
+          }
         }
       }
     },
@@ -489,6 +555,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "生の出力"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исходный вывод"
           }
         }
       }
@@ -531,6 +603,12 @@
             "state" : "translated",
             "value" : "再確認中"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторная проверка"
+          }
         }
       }
     },
@@ -571,6 +649,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再確認中…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторная проверка…"
           }
         }
       }
@@ -613,6 +697,12 @@
             "state" : "translated",
             "value" : "再実行"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить ещё раз"
+          }
         }
       }
     },
@@ -653,6 +743,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "修正を実行"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Применить исправление"
           }
         }
       }
@@ -695,6 +791,12 @@
             "state" : "translated",
             "value" : "診断を実行してから問題を選択すると、詳細と修正方法が表示されます。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустите диагностику, затем выберите проблему, чтобы посмотреть сведения и способы её устранения."
+          }
         }
       }
     },
@@ -735,6 +837,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "brew doctor を実行中…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выполняется brew doctor…"
           }
         }
       }
@@ -777,6 +885,12 @@
             "state" : "translated",
             "value" : "重要度: %@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень: %@"
+          }
         }
       }
     },
@@ -817,6 +931,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "確認を完了できませんでした"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось завершить проверку"
           }
         }
       }
@@ -859,6 +979,12 @@
             "state" : "translated",
             "value" : "非対応"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не поддерживается"
+          }
         }
       }
     },
@@ -899,6 +1025,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "警告"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предупреждение"
           }
         }
       }
@@ -941,6 +1073,12 @@
             "state" : "translated",
             "value" : "警告が見つかりました"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обнаружены проблемы"
+          }
         }
       }
     },
@@ -982,6 +1120,12 @@
             "state" : "translated",
             "value" : "システムは Homebrew を使用する準備ができています"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Система готова к работе с Homebrew"
+          }
         }
       }
     },
@@ -1022,6 +1166,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "brew doctor は問題を検出しませんでした。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команда brew doctor не обнаружила проблем."
           }
         }
       }

@@ -9,6 +9,12 @@
             "state" : "translated",
             "value" : "古いバージョン、ダウンロード、ログ（%lld件）"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устаревшие версии, загрузки и журналы (%lld)"
+          }
         }
       }
     },
@@ -19,6 +25,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "不要な依存関係（%lld件）"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ненужные зависимости (%lld)"
           }
         }
       }
@@ -31,6 +43,12 @@
             "state" : "translated",
             "value" : "古いバージョン、ダウンロード、ログ（1件）"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 устаревшая версия, загрузка или журнал"
+          }
         }
       }
     },
@@ -41,6 +59,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "不要な依存関係（1件）"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 ненужная зависимость"
           }
         }
       }
@@ -53,6 +77,12 @@
             "state" : "translated",
             "value" : "約%@を解放できます"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Можно освободить около %@"
+          }
         }
       }
     },
@@ -63,6 +93,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "--prune=allを追加します。指定しない場合、Homebrewは再インストールを速くするために最近のダウンロードを残します。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавляет параметр --prune=all. Без него Homebrew сохраняет недавние загрузки для быстрой переустановки."
           }
         }
       }
@@ -75,6 +111,12 @@
             "state" : "translated",
             "value" : "リンク切れ"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нерабочая ссылка"
+          }
         }
       }
     },
@@ -85,6 +127,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "キャンセル"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
           }
         }
       }
@@ -97,6 +145,12 @@
             "state" : "translated",
             "value" : "再確認中"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторная проверка"
+          }
         }
       }
     },
@@ -107,6 +161,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "クリーンアップ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить"
           }
         }
       }
@@ -119,6 +179,12 @@
             "state" : "translated",
             "value" : "Homebrewをクリーンアップ"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистка Homebrew"
+          }
         }
       }
     },
@@ -129,6 +195,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrewでクリーンアップできる項目を確認できませんでした。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось проверить, что Homebrew может удалить."
           }
         }
       }
@@ -141,6 +213,12 @@
             "state" : "translated",
             "value" : "完了"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
+          }
         }
       }
     },
@@ -151,6 +229,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "空のフォルダ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пустая папка"
           }
         }
       }
@@ -163,6 +247,12 @@
             "state" : "translated",
             "value" : "Homebrewはこのリストに表示されていない行も出力したため、リストが不完全な可能性があります："
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew вывел строки, которые не удалось распознать. Список может быть неполным:"
+          }
         }
       }
     },
@@ -173,6 +263,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "依存関係としてのみインストールされ、現在はどのFormulaにも必要とされていません。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эти пакеты были установлены только как зависимости и больше не нужны ни одной формуле."
           }
         }
       }
@@ -185,6 +281,12 @@
             "state" : "translated",
             "value" : "クリーンアップする項目はありません"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нечего очищать"
+          }
         }
       }
     },
@@ -195,6 +297,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "古いバージョンとキャッシュされたダウンロードは削除され、復元できません。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устаревшие версии и кэшированные загрузки будут удалены без возможности восстановления."
           }
         }
       }
@@ -207,6 +315,12 @@
             "state" : "translated",
             "value" : "クリーンアップの準備ができました"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Всё готово к очистке"
+          }
         }
       }
     },
@@ -217,6 +331,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "キャッシュされたダウンロードをすべて削除"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить все кэшированные загрузки"
           }
         }
       }
@@ -229,6 +349,12 @@
             "state" : "translated",
             "value" : "上記のすべての項目と、参照されていないキャッシュ済みのダウンロードを削除します"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаляет всё из списка выше и кэшированные загрузки, на которые больше нет ссылок"
+          }
         }
       }
     },
@@ -239,6 +365,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再試行"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить"
           }
         }
       }
@@ -251,6 +383,12 @@
             "state" : "translated",
             "value" : "%@もアンインストールされます。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Также будут удалены: %@."
+          }
         }
       }
     },
@@ -262,6 +400,12 @@
             "state" : "translated",
             "value" : "現在の操作が完了するまでお待ちください。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дождитесь завершения текущей операции."
+          }
         }
       }
     },
@@ -272,6 +416,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "brew cleanupで古いバージョン、古いダウンロード、不要な依存関係は見つかりませんでした。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команда brew cleanup не нашла устаревших версий, старых загрузок или ненужных зависимостей."
           }
         }
       }

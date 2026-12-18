@@ -39,6 +39,12 @@
             "state" : "translated",
             "value" : "%@\n\nこれが成功するまで、アップデートが必要な項目があるかどうかを判断できません。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@\n\nПока проверка не завершится успешно, приложение не сможет определить, какие пакеты нужно обновить."
+          }
         }
       }
     },
@@ -79,6 +85,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@(リンク済み)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (есть симлинки)"
           }
         }
       }
@@ -121,6 +133,12 @@
             "state" : "translated",
             "value" : "%@ — 前回の確認に失敗"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ — последняя проверка не удалась"
+          }
         }
       }
     },
@@ -162,6 +180,12 @@
             "state" : "translated",
             "value" : "%@、未インストール"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, не установлен"
+          }
         }
       }
     },
@@ -202,6 +226,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "現在のフィルタにより、古いパッケージ %lld 件が非表示になっています。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текущие фильтры скрывают устаревшие пакеты (%lld)."
           }
         }
       }
@@ -256,6 +286,36 @@
             "state" : "translated",
             "value" : "%lld 個のパッケージ"
           }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld пакет"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld пакета"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld пакетов"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld пакета"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -303,6 +363,12 @@
             "state" : "translated",
             "value" : "上記のパッケージ %1$lld 個が %2$@ に依存しています。先にそれらをアンインストールしてください。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "От этого пакета зависят другие пакеты (%lld, см. список выше). Сначала удалите их, затем удалите %@."
+          }
         }
       }
     },
@@ -343,6 +409,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld 個のパッケージをアップデートできます"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пакетов к обновлению: %lld"
           }
         }
       }
@@ -385,6 +457,12 @@
             "state" : "translated",
             "value" : "%lld 件のアップデートがあります"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно обновлений: %lld"
+          }
         }
       }
     },
@@ -425,6 +503,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "現在のフィルタにより、古いパッケージ 1 件が非表示になっています。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текущие фильтры скрывают 1 устаревший пакет."
           }
         }
       }
@@ -467,6 +551,12 @@
             "state" : "translated",
             "value" : "1 個のパッケージ"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 пакет"
+          }
         }
       }
     },
@@ -507,6 +597,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "上記のパッケージ 1 個が %@ に依存しています。先にそれをアンインストールしてください。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Указанный выше пакет зависит от %@. Сначала удалите его."
           }
         }
       }
@@ -549,6 +645,12 @@
             "state" : "translated",
             "value" : "1 個のパッケージをアップデートできます"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно обновление 1 пакета"
+          }
         }
       }
     },
@@ -589,6 +691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべて"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все"
           }
         }
       }
@@ -631,6 +739,12 @@
             "state" : "translated",
             "value" : "インストール済みの %lld 個のパッケージはすべて最新です。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все установленные пакеты уже обновлены (%lld)."
+          }
         }
       }
     },
@@ -671,6 +785,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "依存関係として"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как зависимость"
           }
         }
       }
@@ -713,6 +833,12 @@
             "state" : "translated",
             "value" : "利用可能なアップデート"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступные обновления"
+          }
         }
       }
     },
@@ -753,6 +879,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "依存しているパッケージがインストールされているためアンインストールできません。理由を確認するには実行してください。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалению мешают установленные зависимые пакеты. Нажмите, чтобы узнать подробности."
           }
         }
       }
@@ -795,6 +927,12 @@
             "state" : "translated",
             "value" : "まだアンインストールできません。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока удалить нельзя."
+          }
         }
       }
     },
@@ -835,6 +973,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "キャンセル"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
           }
         }
       }
@@ -877,6 +1021,12 @@
             "state" : "translated",
             "value" : "Cask"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каски"
+          }
         }
       }
     },
@@ -917,6 +1067,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップデートを再確認"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить обновления ещё раз"
           }
         }
       }
@@ -959,6 +1115,12 @@
             "state" : "translated",
             "value" : "リストからパッケージを選択すると詳細が表示されます。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите пакет из списка, чтобы посмотреть сведения о нём."
+          }
         }
       }
     },
@@ -999,6 +1161,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップデートを確認できませんでした"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось проверить обновления"
           }
         }
       }
@@ -1041,6 +1209,12 @@
             "state" : "translated",
             "value" : "非推奨"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "УСТАРЕЛО"
+          }
         }
       }
     },
@@ -1081,6 +1255,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "依存関係"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зависимости"
           }
         }
       }
@@ -1123,6 +1303,12 @@
             "state" : "translated",
             "value" : "依存元"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зависимые пакеты"
+          }
         }
       }
     },
@@ -1163,6 +1349,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "非推奨"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устарело"
           }
         }
       }
@@ -1205,6 +1397,12 @@
             "state" : "translated",
             "value" : "詳細"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сведения"
+          }
         }
       }
     },
@@ -1245,6 +1443,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべて最新です"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Всё обновлено"
           }
         }
       }
@@ -1287,6 +1491,12 @@
             "state" : "translated",
             "value" : "Formula"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Формулы"
+          }
         }
       }
     },
@@ -1327,6 +1537,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "依存関係を非表示"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыть зависимости"
           }
         }
       }
@@ -1369,6 +1585,12 @@
             "state" : "translated",
             "value" : "ホームページ"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сайт"
+          }
         }
       }
     },
@@ -1409,6 +1631,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "インストール理由"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Причина установки"
           }
         }
       }
@@ -1451,6 +1679,12 @@
             "state" : "translated",
             "value" : "インストール済み"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установлено"
+          }
         }
       }
     },
@@ -1491,6 +1725,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "インストール済み、最新"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установлена последняя версия"
           }
         }
       }
@@ -1533,6 +1773,12 @@
             "state" : "translated",
             "value" : "インストール日"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дата установки"
+          }
         }
       }
     },
@@ -1573,6 +1819,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "インストール済みパッケージ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установленные пакеты"
           }
         }
       }
@@ -1615,6 +1867,12 @@
             "state" : "translated",
             "value" : "Keg-only"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без симлинков в основном каталоге"
+          }
         }
       }
     },
@@ -1655,6 +1913,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最新バージョン"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Последняя версия"
           }
         }
       }
@@ -1703,6 +1967,12 @@
             "state" : "translated",
             "value" : "ライセンス"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лицензия"
+          }
         }
       }
     },
@@ -1743,6 +2013,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "パッケージを読み込み中…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загрузка пакетов…"
           }
         }
       }
@@ -1785,6 +2061,12 @@
             "state" : "translated",
             "value" : "依存関係はありません。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет зависимостей."
+          }
         }
       }
     },
@@ -1825,6 +2107,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このパッケージに依存するパッケージはありません。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет зависимых пакетов."
           }
         }
       }
@@ -1867,6 +2155,12 @@
             "state" : "translated",
             "value" : "確認するインストール済みパッケージはありません。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет установленных пакетов для проверки."
+          }
         }
       }
     },
@@ -1907,6 +2201,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "古いパッケージ %lld 件に一致する項目はありません"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Совпадений нет среди устаревших пакетов (%lld)"
           }
         }
       }
@@ -1949,6 +2249,12 @@
             "state" : "translated",
             "value" : "古いパッケージ 1 件に一致する項目はありません"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Единственный устаревший пакет не соответствует фильтрам"
+          }
         }
       }
     },
@@ -1989,6 +2295,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一致するアップデートはありません"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет подходящих обновлений"
           }
         }
       }
@@ -2031,6 +2343,12 @@
             "state" : "translated",
             "value" : "選択されていません"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ничего не выбрано"
+          }
         }
       }
     },
@@ -2071,6 +2389,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "なし。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет."
           }
         }
       }
@@ -2113,6 +2437,12 @@
             "state" : "translated",
             "value" : "アップデートする項目はありません"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет обновлений по текущим фильтрам"
+          }
         }
       }
     },
@@ -2153,6 +2483,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "古いバージョン"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ЕСТЬ ОБНОВЛЕНИЕ"
           }
         }
       }
@@ -2195,6 +2531,12 @@
             "state" : "translated",
             "value" : "インストール済みパッケージ %@ を開く"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть установленный пакет %@"
+          }
         }
       }
     },
@@ -2235,6 +2577,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "古いパッケージ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пакеты с доступными обновлениями"
           }
         }
       }
@@ -2277,6 +2625,12 @@
             "state" : "translated",
             "value" : "固定済み"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закреплён"
+          }
         }
       }
     },
@@ -2317,6 +2671,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bottle からインストール — %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установлено из готовой сборки — %@"
           }
         }
       }
@@ -2359,6 +2719,12 @@
             "state" : "translated",
             "value" : "再読み込み"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить обновления"
+          }
         }
       }
     },
@@ -2399,6 +2765,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "範囲"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Область поиска"
           }
         }
       }
@@ -2441,6 +2813,12 @@
             "state" : "translated",
             "value" : "インストール済みパッケージを検索"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поиск установленных пакетов"
+          }
         }
       }
     },
@@ -2482,6 +2860,12 @@
             "state" : "translated",
             "value" : "アップデートを検索"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поиск обновлений"
+          }
         }
       }
     },
@@ -2522,6 +2906,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべてのアップデートを表示"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать все обновления"
           }
         }
       }
@@ -2570,6 +2960,12 @@
             "state" : "translated",
             "value" : "%2$lld 件中 %1$lld 件のアップデートを表示"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показано %lld из %lld обновлений"
+          }
         }
       }
     },
@@ -2610,6 +3006,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "パッケージの読み込み中に問題が発生しました。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось загрузить пакеты."
           }
         }
       }
@@ -2652,6 +3054,12 @@
             "state" : "translated",
             "value" : "このパッケージのアンインストール中に問題が発生しました。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось удалить этот пакет."
+          }
         }
       }
     },
@@ -2692,6 +3100,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このパッケージのアップデート中に問題が発生しました。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось обновить этот пакет."
           }
         }
       }
@@ -2734,6 +3148,12 @@
             "state" : "translated",
             "value" : "ソース"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Источник"
+          }
         }
       }
     },
@@ -2774,6 +3194,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrew を使用して、この Mac から %@ を削除します。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew удалит %@ с этого Mac."
           }
         }
       }
@@ -2816,6 +3242,12 @@
             "state" : "translated",
             "value" : "再試行"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить"
+          }
         }
       }
     },
@@ -2856,6 +3288,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アンインストール"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить"
           }
         }
       }
@@ -2898,6 +3336,12 @@
             "state" : "translated",
             "value" : "%@ をアンインストールしますか?"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить %@?"
+          }
         }
       }
     },
@@ -2938,6 +3382,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アンインストール中"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаление"
           }
         }
       }
@@ -2980,6 +3430,12 @@
             "state" : "translated",
             "value" : "このパッケージをこの Mac からアンインストールします"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаляет этот пакет с Mac"
+          }
         }
       }
     },
@@ -3020,6 +3476,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップデート"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить"
           }
         }
       }
@@ -3062,6 +3524,12 @@
             "state" : "translated",
             "value" : "すべてアップデート(%lld)"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить все (%lld)"
+          }
         }
       }
     },
@@ -3102,6 +3570,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld 個のパッケージをすべてアップデート"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить все пакеты (%lld)"
           }
         }
       }
@@ -3144,6 +3618,12 @@
             "state" : "translated",
             "value" : "アップデートあり"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно обновление"
+          }
         }
       }
     },
@@ -3184,6 +3664,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ へのアップデートがあります"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно обновление до %@"
           }
         }
       }
@@ -3226,6 +3712,12 @@
             "state" : "translated",
             "value" : "%@ にアップデート"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить до %@"
+          }
         }
       }
     },
@@ -3266,6 +3758,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "古い Cask をすべてアップデートします"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновляет все устаревшие каски"
           }
         }
       }
@@ -3308,6 +3806,12 @@
             "state" : "translated",
             "value" : "古い Formula をすべてアップデートします"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновляет все устаревшие формулы"
+          }
         }
       }
     },
@@ -3348,6 +3852,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "古いパッケージをすべてアップデートします"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновляет все устаревшие пакеты"
           }
         }
       }
@@ -3390,6 +3900,12 @@
             "state" : "translated",
             "value" : "検索に一致する %lld 個のパッケージをアップデートします"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновляет пакеты, найденные по запросу (%lld)"
+          }
         }
       }
     },
@@ -3430,6 +3946,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "検索に一致する 1 個のパッケージをアップデートします"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновляет единственный пакет, найденный по запросу"
           }
         }
       }
@@ -3472,6 +3994,12 @@
             "state" : "translated",
             "value" : "このパッケージを利用可能な最新バージョンにアップデートします"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновляет этот пакет до последней доступной версии"
+          }
         }
       }
     },
@@ -3512,6 +4040,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップデート中"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновление"
           }
         }
       }
@@ -3554,6 +4088,12 @@
             "state" : "translated",
             "value" : "はい"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Да"
+          }
         }
       }
     },
@@ -3594,6 +4134,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "インストール済みのパッケージは最新です。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установленный пакет уже обновлён."
           }
         }
       }
@@ -3636,6 +4182,12 @@
             "state" : "translated",
             "value" : "あなたのパッケージ"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваши пакеты"
+          }
         }
       }
     },
@@ -3676,6 +4228,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アンインストールを妨げています"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "мешают удалению"
           }
         }
       }

@@ -45,6 +45,12 @@
             "state": "translated",
             "value": "%@ (повʼязано)"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (есть симлинки)"
+          }
         }
       }
     },
@@ -92,6 +98,12 @@
             "state": "translated",
             "value": "%@ встановлень (30дн.)"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установок за 30 дн.: %@"
+          }
         }
       }
     },
@@ -138,6 +150,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ встановлено за 30 днів"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Число установок за последние 30 дней: %@"
           }
         }
       }
@@ -192,6 +210,12 @@
             "state": "translated",
             "value": "%1$lld пакетів відповідають “%2$@”"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Найдено пакетов: %lld (запрос «%@»)"
+          }
         }
       }
     },
@@ -238,6 +262,12 @@
           "stringUnit": {
             "state": "translated",
             "value": " 1 пакет відповідає “%@”"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "По запросу «%@» найден 1 пакет"
           }
         }
       }
@@ -286,6 +316,12 @@
             "state": "translated",
             "value": "Встановлено за 30 днів"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установки за 30 дней"
+          }
         }
       }
     },
@@ -332,6 +368,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Усе"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все"
           }
         }
       }
@@ -380,6 +422,12 @@
             "state": "translated",
             "value": "Як залежність"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как зависимость"
+          }
         }
       }
     },
@@ -426,6 +474,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Casks"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каски"
           }
         }
       }
@@ -474,6 +528,12 @@
             "state": "translated",
             "value": "Виберіть пакет у розділі «Огляд» щоб переглянути деталі."
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите пакет в каталоге, чтобы посмотреть сведения о нём."
+          }
         }
       }
     },
@@ -520,6 +580,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Не вдалось завантажити пакети"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось загрузить пакеты"
           }
         }
       }
@@ -568,6 +634,12 @@
             "state": "translated",
             "value": "Не вдалось виконати пошук пакетів"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось выполнить поиск пакетов"
+          }
         }
       }
     },
@@ -614,6 +686,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Залежності"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зависимости"
           }
         }
       }
@@ -662,6 +740,12 @@
             "state": "translated",
             "value": "Деталі"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сведения"
+          }
         }
       }
     },
@@ -708,6 +792,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Огляд пакетів"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Список пакетов в каталоге"
           }
         }
       }
@@ -756,6 +846,12 @@
             "state": "translated",
             "value": "Formulae"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Формулы"
+          }
         }
       }
     },
@@ -802,6 +898,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Домашня сторінка"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сайт"
           }
         }
       }
@@ -850,6 +952,12 @@
             "state": "translated",
             "value": "ВСТАНОВЛЕНО"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "УСТАНОВЛЕНО"
+          }
         }
       }
     },
@@ -896,6 +1004,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Встановити"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установить"
           }
         }
       }
@@ -944,6 +1058,12 @@
             "state": "translated",
             "value": "Причина встановлення"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Причина установки"
+          }
         }
       }
     },
@@ -990,6 +1110,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Встановлено"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установлено"
           }
         }
       }
@@ -1038,6 +1164,12 @@
             "state": "translated",
             "value": "Дата встановлення "
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дата установки"
+          }
         }
       }
     },
@@ -1084,6 +1216,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Встановлюється "
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установка"
           }
         }
       }
@@ -1132,6 +1270,12 @@
             "state": "translated",
             "value": "Встановлює цей пакет на ваш Мак"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Устанавливает этот пакет на Mac"
+          }
         }
       }
     },
@@ -1178,6 +1322,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Остання версія "
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последняя версия"
           }
         }
       }
@@ -1232,6 +1382,12 @@
             "state": "translated",
             "value": "Ліцензія "
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лицензия"
+          }
         }
       }
     },
@@ -1278,6 +1434,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Завантаження пакетів…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загрузка пакетов…"
           }
         }
       }
@@ -1326,6 +1488,12 @@
             "state": "translated",
             "value": "Найпопулярніші пакети за останні 30 днів"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чаще всего устанавливали за последние 30 дней"
+          }
         }
       }
     },
@@ -1372,6 +1540,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Немає відповідних casks"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет подходящих касков"
           }
         }
       }
@@ -1420,6 +1594,12 @@
             "state": "translated",
             "value": "Немає залежностей"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет зависимостей."
+          }
         }
       }
     },
@@ -1466,6 +1646,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Немає відповідних formulae"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подходящих формул нет"
           }
         }
       }
@@ -1514,6 +1700,12 @@
             "state": "translated",
             "value": "Немає збігів"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Совпадений нет"
+          }
         }
       }
     },
@@ -1560,6 +1752,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Нічого не вибрано"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ничего не выбрано"
           }
         }
       }
@@ -1608,6 +1806,12 @@
             "state": "translated",
             "value": "Нічого не знайдено для “%@”"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "По запросу «%@» ничего не найдено"
+          }
         }
       }
     },
@@ -1648,6 +1852,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "人気の Cask"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Популярные каски"
           }
         }
       }
@@ -1690,6 +1900,12 @@
             "state": "translated",
             "value": "人気の Formula"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Популярные формулы"
+          }
         }
       }
     },
@@ -1730,6 +1946,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bottle からインストール — %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установлено из готовой сборки — %@"
           }
         }
       }
@@ -1772,6 +1994,12 @@
             "state": "translated",
             "value": "結果"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результаты"
+          }
         }
       }
     },
@@ -1812,6 +2040,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "範囲"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Область поиска"
           }
         }
       }
@@ -1854,6 +2088,12 @@
             "state": "translated",
             "value": "Homebrew のパッケージを検索"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поиск пакетов Homebrew"
+          }
         }
       }
     },
@@ -1895,6 +2135,12 @@
             "state": "translated",
             "value": "検索中…"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поиск…"
+          }
         }
       }
     },
@@ -1935,6 +2181,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "「発見」のパッケージを読み込み中に問題が発生しました。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось загрузить пакеты из каталога."
           }
         }
       }
@@ -1983,6 +2235,12 @@
             "state": "translated",
             "value": "カタログの検索中に問題が発生しました。"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось выполнить поиск по каталогу."
+          }
         }
       }
     },
@@ -2023,6 +2281,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "このパッケージのインストール中に問題が発生しました。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось установить этот пакет."
           }
         }
       }
@@ -2065,6 +2329,12 @@
             "state": "translated",
             "value": "ソース"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Источник"
+          }
         }
       }
     },
@@ -2105,6 +2375,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "トレンド"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Популярное"
           }
         }
       }

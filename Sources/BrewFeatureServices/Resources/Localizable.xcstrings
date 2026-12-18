@@ -39,6 +39,12 @@
             "state" : "translated",
             "value" : "%1$@: %2$@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@"
+          }
         }
       }
     },
@@ -73,6 +79,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld 個のサービスが実行中"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запущено служб: %lld"
           }
         }
       }
@@ -109,6 +121,12 @@
             "state" : "translated",
             "value" : "1 個のサービスが実行中"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запущена 1 служба"
+          }
         }
       }
     },
@@ -143,6 +161,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべて"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все"
           }
         }
       }
@@ -179,6 +203,12 @@
             "state" : "translated",
             "value" : "詳細はエラーログを確認してください。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подробности в журнале ошибок."
+          }
         }
       }
     },
@@ -202,6 +232,12 @@
             "state" : "translated",
             "value" : "すべてのサービスを表示するには「すべて」を選択してください。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите «Все», чтобы увидеть все службы."
+          }
         }
       }
     },
@@ -224,6 +260,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "リストからサービスを選択すると詳細が表示されます。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите службу из списка, чтобы посмотреть сведения о ней."
           }
         }
       }
@@ -260,6 +302,12 @@
             "state" : "translated",
             "value" : "設定ファイル"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл конфигурации"
+          }
         }
       }
     },
@@ -294,6 +342,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "コピーしました"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировано"
           }
         }
       }
@@ -330,6 +384,12 @@
             "state" : "translated",
             "value" : "コピー"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать"
+          }
         }
       }
     },
@@ -364,6 +424,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "パスをコピー: %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать путь: %@"
           }
         }
       }
@@ -400,6 +466,12 @@
             "state" : "translated",
             "value" : "Homebrew のサービスを読み込めませんでした。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось получить список служб Homebrew."
+          }
         }
       }
     },
@@ -434,6 +506,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "詳細"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сведения"
           }
         }
       }
@@ -470,6 +548,12 @@
             "state" : "translated",
             "value" : "エラーログ"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Журнал ошибок"
+          }
         }
       }
     },
@@ -504,6 +588,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "終了コード"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Код завершения"
           }
         }
       }
@@ -540,6 +630,12 @@
             "state" : "translated",
             "value" : "ファイル"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файлы"
+          }
         }
       }
     },
@@ -574,6 +670,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このサービスを管理するのに十分な情報が Homebrew から報告されていません。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew не предоставил достаточно сведений для управления этой службой."
           }
         }
       }
@@ -610,6 +712,12 @@
             "state" : "translated",
             "value" : "いいえ"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет"
+          }
         }
       }
     },
@@ -645,6 +753,12 @@
             "state" : "translated",
             "value" : "エラーログのパスは報告されていません。"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путь к журналу ошибок не указан."
+          }
         }
       }
     },
@@ -668,6 +782,12 @@
             "state" : "translated",
             "value" : "一致するサービスはありません"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подходящих служб нет"
+          }
         }
       }
     },
@@ -690,6 +810,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選択されていません"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ничего не выбрано"
           }
         }
       }
@@ -726,6 +852,12 @@
             "state" : "translated",
             "value" : "サービスはありません"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет служб"
+          }
         }
       }
     },
@@ -760,6 +892,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ここで管理できるのは現在のユーザが所有するサービスのみです。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Здесь можно управлять только службами текущего пользователя."
           }
         }
       }
@@ -796,6 +934,12 @@
             "state" : "translated",
             "value" : "プロセス ID(PID)"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Идентификатор процесса (PID)"
+          }
         }
       }
     },
@@ -830,6 +974,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再読み込み"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить список"
           }
         }
       }
@@ -866,6 +1016,12 @@
             "state" : "translated",
             "value" : "再起動"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перезапустить"
+          }
         }
       }
     },
@@ -900,6 +1056,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このサービスを再起動します"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перезапускает эту службу"
           }
         }
       }
@@ -936,6 +1098,12 @@
             "state" : "translated",
             "value" : "実行中"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запущенные"
+          }
         }
       }
     },
@@ -970,6 +1138,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "スケジュール可能"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запуск по расписанию"
           }
         }
       }
@@ -1006,6 +1180,12 @@
             "state" : "translated",
             "value" : "サービス"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Службы"
+          }
         }
       }
     },
@@ -1040,6 +1220,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "インストール済みの Formula のサービスがここに表示されます。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Здесь появятся службы из установленных формул."
           }
         }
       }
@@ -1076,6 +1262,12 @@
             "state" : "translated",
             "value" : "現在のユーザのサービスを表示します"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывает службы текущего пользователя"
+          }
         }
       }
     },
@@ -1110,6 +1302,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "標準ログ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Журнал стандартного вывода"
           }
         }
       }
@@ -1146,6 +1344,12 @@
             "state" : "translated",
             "value" : "開始"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустить"
+          }
         }
       }
     },
@@ -1180,6 +1384,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ログイン時に開始"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запуск при входе"
           }
         }
       }
@@ -1216,6 +1426,12 @@
             "state" : "translated",
             "value" : "このサービスを開始します"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запускает эту службу"
+          }
         }
       }
     },
@@ -1250,6 +1466,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "状態"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Состояние"
           }
         }
       }
@@ -1286,6 +1508,12 @@
             "state" : "translated",
             "value" : "停止"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остановить"
+          }
         }
       }
     },
@@ -1320,6 +1548,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停止中"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остановленные"
           }
         }
       }
@@ -1356,6 +1590,12 @@
             "state" : "translated",
             "value" : "このサービスを停止します"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Останавливает эту службу"
+          }
         }
       }
     },
@@ -1390,6 +1630,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "不明"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Неизвестно"
           }
         }
       }
@@ -1426,6 +1672,12 @@
             "state" : "translated",
             "value" : "ユーザ"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пользователь"
+          }
         }
       }
     },
@@ -1460,6 +1712,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "はい"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Да"
           }
         }
       }
