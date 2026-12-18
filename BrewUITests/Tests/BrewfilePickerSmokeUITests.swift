@@ -4,7 +4,7 @@ import XCTest
 final class BrewfilePickerSmokeUITests: BrewUITestCase {
     @MainActor
     func testCancelsThenInstallsExtensionlessBrewfile() throws {
-        let folder = FileManager.default.temporaryDirectory
+        let folder = FileManager.default.homeDirectoryForCurrentUser
             .appendingPathComponent("Brewfile Picker \(UUID().uuidString)", isDirectory: true)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: false)
         defer { try? FileManager.default.removeItem(at: folder) }
@@ -30,9 +30,15 @@ final class BrewfilePickerSmokeUITests: BrewUITestCase {
         install.click()
         XCTAssertTrue(cancel.waitForExistence(timeout: BrewUITestTimeout.default))
         app.typeKey("g", modifierFlags: [.command, .shift])
-        app.typeText(folder.path + "\n")
-        let brewfile = app.staticTexts.matching(identifier: "Brewfile").firstMatch
-        XCTAssertTrue(brewfile.waitForExistence(timeout: 10))
+        app.typeText(folder.path)
+        app.typeKey(XCUIKeyboardKey.return, modifierFlags: [])
+        let brewfile = app.descendants(matching: .any).matching(
+            NSPredicate(format: "label == %@ OR identifier == %@", "Brewfile", "Brewfile"),
+        ).firstMatch
+        guard brewfile.waitForExistence(timeout: 10) else {
+            XCTFail("Brewfile was not exposed after opening the fixture folder. Accessibility tree: \(app.debugDescription)")
+            return
+        }
         brewfile.click()
         let confirm = app.buttons.matching(identifier: "Install").firstMatch
         XCTAssertTrue(confirm.exists && confirm.isEnabled)
