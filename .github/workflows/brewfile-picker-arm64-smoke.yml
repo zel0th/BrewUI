@@ -1,0 +1,46 @@
+name: Brewfile picker smoke (ARM64)
+on:
+  push:
+    branches: [brewfile-picker-arm64-smoke]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  picker:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify Apple Silicon and select Xcode
+        run: |
+          test "$(uname -m)" = arm64
+          if [[ -d /Applications/Xcode_26.6.app ]]; then
+            sudo xcode-select --switch /Applications/Xcode_26.6.app/Contents/Developer
+          fi
+          xcodebuild -version
+      - name: Build, app tests and strict catalog check
+        run: |
+          set -o pipefail
+          xcodebuild test -project Homebrew.xcodeproj -scheme Brew-Unit \
+            -derivedDataPath DerivedData -destination 'platform=macOS' \
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO \
+            | tee xcodebuild.log
+          scripts/localize sync --check --skip-build --derived-data DerivedData
+      - name: Open, dismiss and accept a Brewfile
+        run: |
+          set -o pipefail
+          scripts/test-ui -parallel-testing-enabled NO -only-testing:BrewUITests/BrewfilePickerSmokeUITests | tee xcodebuild-ui.log
+      - name: Upload diagnostics on failure
+        if: failure() || cancelled()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: brewfile-picker-arm64-logs
+          path: |
+            xcodebuild.log
+            xcodebuild-ui.log
+            UITestResults.xcresult
+          if-no-files-found: ignore
+          retention-days: 7

@@ -55,6 +55,15 @@ nonisolated enum FakeBrew {
 
     scenario_dir="${BREW_UITEST_FIXTURES:?}/${BREW_UITEST_SCENARIO:?}/brew"
     state_dir="${BREW_UITEST_FIXTURES}/${BREW_UITEST_SCENARIO}/state"
+    # The focused picker test runs only the fixture, never real Homebrew.
+    if [[ "${1:-}" == bundle && "${2:-}" == install ]]; then
+        [[ "$#" -eq 4 && "$3" == --no-upgrade && "$4" == --file=* ]] || exit 65
+        brewfile="${4#--file=}"
+        [[ "$brewfile" == */Brewfile\\ Picker\\ */Brewfile && -f "$brewfile" ]] || exit 66
+        printf '%s\\n' "$@" >> "$brewfile.invocations"
+        exit 0
+    fi
+
     key="$(IFS=_; echo "$*")"
     base="${scenario_dir}/${key}"
 
