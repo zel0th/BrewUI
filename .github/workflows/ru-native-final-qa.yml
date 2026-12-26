@@ -1,0 +1,86 @@
+name: RU localization native final QA (fork only)
+on:
+  push:
+    branches: [codex/ru-native-final-qa]
+permissions:
+  contents: read
+concurrency:
+  group: ru-native-final-qa
+  cancel-in-progress: false
+jobs:
+  ru-native-final-qa:
+    if: github.repository == 'zel0th/BrewUI' && github.ref == 'refs/heads/codex/ru-native-final-qa'
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - name: Confirm GitHub-hosted macOS 26
+        env:
+          RUNNER_ENVIRONMENT: ${{ runner.environment }}
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(sw_vers -productVersion | cut -d. -f1)" = 26
+          sw_vers
+          xcodebuild -version
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Build app and produce Xcode index
+        id: unit
+        run: |
+          set -o pipefail
+          xcodebuild -resolvePackageDependencies -project Homebrew.xcodeproj
+          xcodebuild test \
+            -project Homebrew.xcodeproj -scheme Brew-Unit \
+            -derivedDataPath DerivedData -destination "platform=macOS" \
+            -skipPackagePluginValidation -skipMacroValidation \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- \
+            CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO | tee xcodebuild.log
+      - name: Check string catalog synchronization
+        run: scripts/localize sync --check --skip-build --derived-data DerivedData
+      - name: Actual Russian menu and file-picker smoke (synthetic fixture only)
+        run: |
+          set -o pipefail
+          scripts/test-ui -only-testing:BrewUITests/TextSizeUITests/testRussianMenuAndBrewfilePicker | tee xcodebuild-ui-ru.log
+      - name: Run existing Periphery scan with pinned official binary, not a Mint source build
+        if: always() && steps.unit.outcome == 'success'
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/periphery-3.7.4"
+          tool="$RUNNER_TEMP/periphery-3.7.4"
+          curl --fail --silent --show-error --location --max-time 120 \
+            https://github.com/peripheryapp/periphery/releases/download/3.7.4/periphery-3.7.4.zip -o "$tool/periphery.zip"
+          echo "f8283239a82c638a4d5cfb91c42519980462b7853299562f663eb33ce54c8dc6  $tool/periphery.zip" | shasum -a 256 -c -
+          unzip -q "$tool/periphery.zip" -d "$tool"
+          test -x "$tool/periphery"
+          lipo -archs "$tool/periphery"
+          "$tool/periphery" version | tee "$tool/version.txt"
+          grep -Fx '3.7.4' "$tool/version.txt"
+          index="DerivedData/Index.noindex/DataStore"
+          if [ ! -d "$index" ]; then
+            index="$(find DerivedData -type d -name DataStore -path '*Index*' | head -n 1)"
+          fi
+          test -d "$index"
+          echo "Using index store: $index"
+          if [ -f .periphery-baseline.json ]; then
+            "$tool/periphery" scan --index-store-path "$index" --skip-build \
+              --baseline .periphery-baseline.json --strict --relative-results --format github-actions | tee periphery.log
+          else
+            echo "::warning::No baseline committed: writing the same non-gating seed baseline as the original workflow."
+            "$tool/periphery" scan --index-store-path "$index" --skip-build \
+              --write-baseline .periphery-baseline.json --relative-results | tee periphery.log
+          fi
+      - name: Upload QA evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: ru-native-final-qa-evidence
+          path: |
+            xcodebuild.log
+            xcodebuild-ui-ru.log
+            UITestResults.xcresult
+            periphery.log
+            .periphery-baseline.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7
