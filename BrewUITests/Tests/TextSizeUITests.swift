@@ -71,15 +71,29 @@ final class TextSizeUITests: BrewUITestCase {
         BrewUIMenuItem(app: app, menu: view, item: "Обычный размер текста").assertEnabled(false)
 
         BrewUIMenuItem(app: app, menu: file, item: "Установить из Brewfile…").choose()
-        let warning = app.staticTexts.matching(NSPredicate(
-            format: "label CONTAINS %@", "Homebrew может выполнить код из выбранного файла."
-        )).firstMatch
+        let sheet = app.sheets["open-panel"].firstMatch
+        XCTAssertTrue(sheet.waitForExistence(timeout: BrewUITestTimeout.launch),
+                      "The native file picker must be visible")
+        // macOS exposes the open panel message as AXValue, not AXTitle/label.
+        let warning = sheet.staticTexts["_messageTextField"].firstMatch
         XCTAssertTrue(warning.waitForExistence(timeout: BrewUITestTimeout.launch),
-                      "Russian warning must be rendered inside the file picker")
-        XCTAssertTrue(app.buttons["Установить"].firstMatch.exists,
-                      "Russian confirmation label must be present in the picker")
+                      "The file picker must expose its warning")
+        XCTAssertEqual(warning.value as? String,
+                       "Homebrew может выполнить код из выбранного файла. Выбирайте только Brewfile, которым доверяете.",
+                       "The complete Russian warning must be rendered inside the native picker")
+        let install = sheet.buttons["OKButton"].firstMatch
+        XCTAssertTrue(install.exists, "The picker must have its confirmation button")
+        XCTAssertEqual(install.label, "Установить", "The confirmation label must be Russian")
+        XCTAssertFalse(install.isEnabled, "Without a selected Brewfile the confirmation must be disabled")
+        let cancel = sheet.buttons["CancelButton"].firstMatch
+        XCTAssertTrue(cancel.exists)
+        XCTAssertEqual(cancel.label, "Отменить")
+        let screenshot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        screenshot.name = "Russian Brewfile picker"
+        screenshot.lifetime = .keepAlways
+        add(screenshot)
         app.typeKey(.escape, modifierFlags: [])
-        let gone = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: warning)
+        let gone = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: sheet)
         XCTAssertEqual(XCTWaiter().wait(for: [gone], timeout: BrewUITestTimeout.launch), .completed,
                        "Cancelling must dismiss the picker without selecting a Brewfile")
         BrewUIMenuItem(app: app, menu: file, item: "Установить из Brewfile…").assertEnabled(true)
